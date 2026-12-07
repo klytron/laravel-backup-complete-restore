@@ -5,6 +5,8 @@
 [![License](https://img.shields.io/packagist/l/klytron/laravel-backup-complete-restore.svg)](https://packagist.org/packages/klytron/laravel-backup-complete-restore)
 [![PHP Version](https://img.shields.io/packagist/php-v/klytron/laravel-backup-complete-restore.svg)](https://packagist.org/packages/klytron/laravel-backup-complete-restore)
 
+**Case study:** [https://www.klytron.com/portfolio/laravel-backup-complete-restore-enterprise-package](https://www.klytron.com/portfolio/laravel-backup-complete-restore-enterprise-package)
+
 A comprehensive Laravel package for complete backup restoration, including both database and file restoration from **Spatie Laravel Backup** archives with consolidated configuration and internal health checks.
 
 ## ✨ Features
